@@ -8,11 +8,14 @@ export default tseslint.config(
     ignores: ['dist/**', 'node_modules/**', 'coverage/**'],
   },
   eslint.configs.recommended,
-  ...tseslint.configs.recommended,
+  ...tseslint.configs.recommendedTypeChecked,
   {
     files: ['apps/**/*.ts', 'libs/**/*.ts'],
     languageOptions: {
       globals: globals.node,
+      parserOptions: {
+        projectService: true,
+      },
     },
   },
   eslintConfigPrettier,
