@@ -4,7 +4,7 @@ NestJS monorepo project.
 
 ## Requirements
 
-- Node.js `22.22.3`
+- Node.js `26.15.1`
 - npm `11.21.3`
 
 Install the required npm version:

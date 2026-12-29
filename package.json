@@ -52,8 +52,8 @@
     "webpack-node-externals": "^3.0.0"
   },
   "engines": {
-    "node": ">=22.9.0 <23",
-    "npm": ">=11 <12"
-  },
-  "packageManager": "npm@11.21.3"
+  "node": "26.15.1",
+  "npm": "11.21.3"
+},
+"packageManager": "npm@11.21.3"
 }
