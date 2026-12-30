@@ -21,6 +21,42 @@ Install project dependencies:
 npm ci
 ```
 
+## Environment setup
+
+Before running the API, create a local environment file from the example:
+
+```bash
+cp apps/api/.env.example apps/api/.env
+```
+
+On Windows PowerShell, use:
+
+```powershell
+Copy-Item apps/api/.env.example apps/api/.env
+```
+
+Start PostgreSQL and Redis containers using Docker Compose:
+
+```bash
+docker compose up -d
+```
+
+This command starts both services in the background. You can check their status with:
+
+```bash
+docker compose ps
+```
+
+The API loads environment variables from `apps/api/.env`.
+
+To stop the containers, run:
+
+```bash
+docker compose down
+```
+
+The `.env` file contains local configuration and must not be committed to Git.
+
 ## Development
 
 Start the API in watch mode:
